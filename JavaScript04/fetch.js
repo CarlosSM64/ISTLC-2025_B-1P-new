@@ -1,7 +1,8 @@
 const fetch = require(`node-fetch`);
 
 const url = "https://crudcrud.com/api/b71b76658f4e439baa7e32486909e78a/";
-/*
+
+
 fetch(`${url}persona`)
 .then(respuesta => respuesta.json())
 .then(data => console.log(data))
@@ -12,17 +13,16 @@ function obtenerPersonas(id){
     .then(respuesta => respuesta.json())
     .then(data => console.log(data))
     .catch(error => console.log(error))
+}
 
-}*/
 
-/*
 function obtenerPersonaPorID(){
     fetch(`https://crudcrud.com/api/b71b76658f4e439baa7e32486909e78a/persona/${id}`)
     .then(respuesta => respuesta.json())
     .then(data => console.log(data))
     .catch(error => console.log(error))
 }
-*/
+
 
 let persona1 = {
     nombre : "Jose",
